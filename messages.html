@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="messages">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+    <main class="container dash-layout">
+    <aside class="side-nav">
+      <h4>Client</h4>
+      <a data-client-nav="dashboard" href="dashboard.html">Dashboard</a>
+      <a data-client-nav="tracking" href="tracking.html">Tracking</a>
+      <a data-client-nav="payments" href="payments.html">Payments</a>
+      <a data-client-nav="messages" href="messages.html">Messages</a>
+      <a data-client-nav="profile" href="profile.html">Profile</a>
+      <a class="logout" href="#" onclick="localStorage.removeItem('archifyUser'); window.location.href='login.html'; return false;">Logout</a>
+    </aside>
+    <div>
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Messages</p>
+          <h1 class="section-title">Client–Admin chat</h1>
+          <p class="section-sub">Stay synced with project managers and admins with a calm, premium chat layout.</p>
+        </div>
+      </div>
+
+      <div class="chat-layout">
+        <aside class="conversation-list">
+          <div class="conversation-item active">
+            <div>
+              <strong>Verdant Courtyard House</strong>
+              <p class="card-meta">Omar · Project Manager</p>
+            </div>
+            <span class="pill gold">Live</span>
+          </div>
+          <div class="conversation-item">
+            <div>
+              <strong>Azura Urban Retreat</strong>
+              <p class="card-meta">Lina · Admin</p>
+            </div>
+            <span class="card-meta">2 new</span>
+          </div>
+          <div class="conversation-item">
+            <div>
+              <strong>Billing</strong>
+              <p class="card-meta">Finance Desk</p>
+            </div>
+          </div>
+        </aside>
+        <section class="chat-window">
+          <div class="chat-header">
+            <div>
+              <p class="chip">Verdant Courtyard House</p>
+              <strong>Omar · Project Manager</strong>
+            </div>
+            <a class="btn btn-ghost" href="payments.html">Open payments</a>
+          </div>
+          <div class="chat-messages">
+            <div class="bubble agent">Hi Jordan, shared the lighting layout Rev 3 for your approval.<small>09:10</small></div>
+            <div class="bubble user">Thanks. I like the cove detail — can we dim it lower?<small>09:12</small></div>
+            <div class="bubble agent">Yes, adding a 0-10V dimmer range. Will update the spec sheet.<small>09:14</small></div>
+          </div>
+          <div class="chat-input">
+            <input type="text" placeholder="Type a message" />
+            <button class="btn btn-primary" type="button">Send</button>
+          </div>
+        </section>
+      </div>
+    </section>
+      </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+

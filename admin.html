@@ -1,0 +1,123 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+    <main class="container admin-layout">
+    <aside class="admin-nav">
+      <h4>Admin</h4>
+      <a data-admin-nav="admin" href="admin.html">Dashboard</a>
+      <a data-admin-nav="manage-services" href="#services">Manage Services</a>
+      <a data-admin-nav="manage-requests" href="#requests">Manage Requests</a>
+      <a data-admin-nav="manage-users" href="#users">Manage Users</a>
+      <a class="logout" href="#" onclick="localStorage.removeItem('archifyAdmin'); window.location.href='admin-login.html'; return false;">Logout</a>
+    </aside>
+    <div>
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Admin dashboard</p>
+          <h1 class="section-title">Operations overview.</h1>
+          <p class="section-sub">Monitor pipeline, allocations, and approvals in one control panel.</p>
+        </div>
+        <a class="btn btn-ghost" href="admin-login.html">Switch account</a>
+      </div>
+
+      <div class="card-row">
+        <div class="stat-card"><p class="stat-label">Pipeline</p><p class="stat-value">9</p><p class="card-meta">Active leads</p></div>
+        <div class="stat-card"><p class="stat-label">In delivery</p><p class="stat-value">6</p><p class="card-meta">Projects</p></div>
+        <div class="stat-card"><p class="stat-label">Utilization</p><p class="stat-value">82%</p><p class="card-meta">Team capacity</p></div>
+        <div class="stat-card"><p class="stat-label">Satisfaction</p><p class="stat-value">9.5</p><p class="card-meta">Client CSAT</p></div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:24px;">
+        <div class="table-panel" id="requests">
+          <h3 class="section-title" style="font-size:22px;">Leads</h3>
+          <table class="table">
+            <thead><tr><th>Client</th><th>Type</th><th>Stage</th><th>Owner</th></tr></thead>
+            <tbody>
+              <tr><td>Horizon Group</td><td>Hospitality</td><td><span class="status-pill amber">Proposal</span></td><td>Lina</td></tr>
+              <tr><td>Omni Residences</td><td>Residential</td><td><span class="status-pill green">Discovery</span></td><td>Khaled</td></tr>
+              <tr><td>Museum Foundation</td><td>Cultural</td><td><span class="status-pill red">Awaiting info</span></td><td>Amina</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-panel" id="requests">
+          <h3 class="section-title" style="font-size:22px;">Team allocation</h3>
+          <table class="table">
+            <thead><tr><th>Name</th><th>Role</th><th>Load</th></tr></thead>
+            <tbody>
+              <tr><td>Omar</td><td>Lead Architect</td><td>92%</td></tr>
+              <tr><td>Priya</td><td>Interior Lead</td><td>76%</td></tr>
+              <tr><td>Jonas</td><td>Visualization</td><td>68%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="surface" id="users" style="margin-top:18px;">
+      <h3 class="section-title" style="font-size:22px;">Manage users</h3>
+      <div class="activity-list">
+        <div class="activity-item"><strong>Omar</strong><p class="card-meta">Lead Architect · Full access</p></div>
+        <div class="activity-item"><strong>Lina</strong><p class="card-meta">Admin · Billing + projects</p></div>
+        <div class="activity-item"><strong>Jonas</strong><p class="card-meta">Visualization · Limited</p></div>
+      </div>
+    </div>
+    
+        <div class="activity-item"><strong>Lina</strong><p class="card-meta">Admin · Billing + projects</p></div>
+        <div class="activity-item"><strong>Jonas</strong><p class="card-meta">Visualization · Limited</p></div>
+      </div>
+    </div>
+  </section>
+      </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

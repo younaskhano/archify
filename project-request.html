@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Request — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="request">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">New project</p>
+          <h1 class="section-title">Tell us about your build.</h1>
+          <p class="section-sub">We respond within 72 hours with a proposal, timeline, and design DNA preview.</p>
+        </div>
+        <a class="btn btn-ghost" href="packages.html">View packages</a>
+      </div>
+      <form class="form-panel" data-validate>
+        <div class="columns">
+          <div>
+            <div class="form-group">
+              <label for="title">Project title</label>
+              <input id="title" name="title" required placeholder="Verdant Courtyard House" />
+              <span class="form-error" data-error="title">Title is required</span>
+            </div>
+            <div class="form-group">
+              <label for="type">Project type</label>
+              <select id="type" name="type" required>
+                <option value="">Select type</option>
+                <option>Private residence</option>
+                <option>Hospitality</option>
+                <option>Workplace</option>
+                <option>Cultural</option>
+              </select>
+              <span class="form-error" data-error="type">Type is required</span>
+            </div>
+            <div class="form-group">
+              <label for="service">Service required</label>
+              <select id="service" name="service" required>
+                <option value="">Select</option>
+                <option>Architecture</option>
+                <option>Interiors</option>
+                <option>Architecture + Interiors</option>
+                <option>Construction Admin</option>
+              </select>
+              <span class="form-error" data-error="service">Service is required</span>
+            </div>
+            <div class="form-group">
+              <label for="style">Style preference</label>
+              <input id="style" name="style" required placeholder="Warm minimalism, monolithic stone, bronze accents" />
+              <span class="form-error" data-error="style">Style preference required</span>
+            </div>
+          </div>
+          <div>
+            <div class="form-group">
+              <label for="budget">Budget (USD)</label>
+              <input id="budget" name="budget" required placeholder="$1,200,000" />
+              <span class="form-error" data-error="budget">Budget is required</span>
+            </div>
+            <div class="form-group">
+              <label for="timeline">Timeline</label>
+              <input id="timeline" name="timeline" required placeholder="Q4 2026" />
+              <span class="form-error" data-error="timeline">Timeline is required</span>
+            </div>
+            <div class="form-group">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" rows="4" required placeholder="Site context, goals, stakeholders, constraints..."></textarea>
+              <span class="form-error" data-error="notes">Notes are required</span>
+            </div>
+            <div class="form-group">
+              <label>Upload references</label>
+              <label class="upload-zone">
+                <input type="file" name="files" multiple style="display:none;" />
+                <span>Drag & drop files or click to upload (PDF, JPG, PNG)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-primary" type="submit">Submit request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+

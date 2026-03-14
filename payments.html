@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payments — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="payments">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+    <main class="container dash-layout">
+    <aside class="side-nav">
+      <h4>Client</h4>
+      <a data-client-nav="dashboard" href="dashboard.html">Dashboard</a>
+      <a data-client-nav="tracking" href="tracking.html">Tracking</a>
+      <a data-client-nav="payments" href="payments.html">Payments</a>
+      <a data-client-nav="messages" href="messages.html">Messages</a>
+      <a data-client-nav="profile" href="profile.html">Profile</a>
+      <a class="logout" href="#" onclick="localStorage.removeItem('archifyUser'); window.location.href='login.html'; return false;">Logout</a>
+    </aside>
+    <div>
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Payments</p>
+          <h1 class="section-title">Billing hub</h1>
+          <p class="section-sub">Review invoices, payment history, and totals with a clear control-panel layout.</p>
+        </div>
+        <a class="btn btn-primary" href="checkout.html">Make a payment</a>
+      </div>
+
+      <div class="card-row">
+        <div class="invoice-card">
+          <p class="stat-label">Outstanding</p>
+          <p class="stat-value">$24,600</p>
+          <p class="invoice-meta">Due Mar 21 · Invoice #2841</p>
+        </div>
+        <div class="invoice-card">
+          <p class="stat-label">Paid to date</p>
+          <p class="stat-value">$182,000</p>
+          <p class="invoice-meta">Across 6 invoices</p>
+        </div>
+        <div class="invoice-card">
+          <p class="stat-label">Next milestone</p>
+          <p class="stat-value">30%</p>
+          <p class="invoice-meta">Design Development package</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:20px;">
+        <div class="table-panel">
+          <h3 class="section-title" style="font-size:22px;">Payment history</h3>
+          <table class="table">
+            <thead><tr><th>Date</th><th>Invoice</th><th>Amount</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Mar 02</td><td>#2840</td><td>$48,000</td><td><span class="status-pill green">Paid</span></td></tr>
+              <tr><td>Jan 18</td><td>#2833</td><td>$32,400</td><td><span class="status-pill green">Paid</span></td></tr>
+              <tr><td>Dec 05</td><td>#2830</td><td>$18,200</td><td><span class="status-pill green">Paid</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-panel">
+          <h3 class="section-title" style="font-size:22px;">Invoices</h3>
+          <div class="activity-list">
+            <div class="activity-item">
+              <div>
+                <strong>Invoice #2841</strong>
+                <p class="card-meta">DD package · Due Mar 21</p>
+              </div>
+              <div class="pill gold">Pay now</div>
+            </div>
+            <div class="activity-item">
+              <div>
+                <strong>Invoice #2840</strong>
+                <p class="card-meta">Concept package · Paid Mar 02</p>
+              </div>
+              <div class="pill">Download</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+      </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+

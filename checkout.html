@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="checkout">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Checkout</p>
+          <h1 class="section-title">Secure your engagement.</h1>
+          <p class="section-sub">We collect only what's needed to reserve your slot. A concierge will confirm details within one business day.</p>
+        </div>
+        <div class="checkout-steps">
+          <div class="checkout-step"><strong>1. Select</strong><br/>Choose package</div>
+          <div class="checkout-step"><strong>2. Details</strong><br/>Contact & project info</div>
+          <div class="checkout-step"><strong>3. Confirm</strong><br/>Payment & receipt</div>
+        </div>
+      </div>
+
+      <form id="checkout-form" class="form-panel" data-validate>
+        <div class="columns">
+          <div>
+            <div class="form-group">
+              <label for="package">Package</label>
+              <select id="package" name="package" required>
+                <option value="Signature">Signature</option>
+                <option value="Studio">Studio</option>
+                <option value="Atelier">Atelier</option>
+              </select>
+              <span class="form-error" data-error="package">Select a package</span>
+            </div>
+            <div class="form-group">
+              <label for="fullname">Full name</label>
+              <input id="fullname" name="fullname" required placeholder="Jordan Ellis" />
+              <span class="form-error" data-error="fullname">Name is required</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="you@company.com" />
+              <span class="form-error" data-error="email">Valid email required</span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" required placeholder="+1 415 555 0134" />
+              <span class="form-error" data-error="phone">Phone is required</span>
+            </div>
+          </div>
+          <div>
+            <div class="form-group">
+              <label for="site">Project site</label>
+              <input id="site" name="site" required placeholder="Riyadh, KSA" />
+              <span class="form-error" data-error="site">Site is required</span>
+            </div>
+            <div class="form-group">
+              <label for="budget">Budget (USD)</label>
+              <input id="budget" name="budget" required placeholder="$1,200,000" />
+              <span class="form-error" data-error="budget">Budget is required</span>
+            </div>
+            <div class="form-group">
+              <label for="timeline">Desired completion</label>
+              <input id="timeline" name="timeline" required placeholder="Q4 2026" />
+              <span class="form-error" data-error="timeline">Timeline is required</span>
+            </div>
+            <div class="form-group">
+              <label for="notes">Notes</label>
+              <textarea id="notes" name="notes" rows="3" required placeholder="Key goals, constraints, stakeholders..."></textarea>
+              <span class="form-error" data-error="notes">Notes are required</span>
+            </div>
+          </div>
+        </div>
+        <div class="summary-bar" style="margin: 10px 0 18px;">
+          <div class="summary-pill">Secure payment via Stripe</div>
+          <div class="summary-pill">Amend scope anytime before IFC</div>
+        </div>
+        <button class="btn btn-primary" type="submit">Confirm checkout</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+

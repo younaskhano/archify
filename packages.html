@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Packages — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="packages">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Packages</p>
+          <h1 class="section-title">Choose the engagement tier that fits your build.</h1>
+          <p class="section-sub">Flexible, transparent packages with concierge support. You can upgrade anytime.</p>
+        </div>
+        <a class="btn btn-primary" href="checkout.html">Proceed to checkout</a>
+      </div>
+      <div class="grid grid-3">
+        <article class="package-card" data-plan="Basic">
+          <div class="chip">Basic</div>
+          <h3>Basic</h3>
+          <p class="card-meta">SAR 1,000 – SAR 3,000</p>
+          <ul class="card-meta" style="padding-left:16px; line-height:1.6;">
+            <li>Initial consultation</li>
+            <li>Site / space review</li>
+            <li>Concept discussion</li>
+            <li>Simple layout guidance</li>
+            <li>Mood / style direction</li>
+            <li>One revision round</li>
+          </ul>
+        </article>
+        <article class="package-card" data-plan="Standard">
+          <div class="chip">Most chosen</div>
+          <h3>Standard</h3>
+          <p class="card-meta">SAR 5,000</p>
+          <ul class="card-meta" style="padding-left:16px; line-height:1.6;">
+            <li>Design consultation</li>
+            <li>Concept layout planning</li>
+            <li>2D space planning</li>
+            <li>Facade or interior concept direction</li>
+            <li>Basic 3D concept views</li>
+            <li>Material suggestions</li>
+            <li>2–3 revision rounds</li>
+          </ul>
+        </article>
+        <article class="package-card" data-plan="Premium">
+          <div class="chip">Premium</div>
+          <h3>Premium</h3>
+          <p class="card-meta">Custom (above Standard)</p>
+          <ul class="card-meta" style="padding-left:16px; line-height:1.6;">
+            <li>Detailed consultation and project brief</li>
+            <li>Full design concept</li>
+            <li>Advanced 2D planning</li>
+            <li>3D views / 3D sketches</li>
+            <li>Facade & interior detailing</li>
+            <li>Material and finish selection</li>
+            <li>Multiple revisions</li>
+            <li>Project coordination support</li>
+          </ul>
+        </article>
+      </div>
+      <form class="form-panel" style="margin-top:26px;" data-validate>
+        <input type="hidden" id="selected-plan" name="plan" value="Standard">
+        <div class="form-group">
+          <label>Selected package</label>
+          <div class="summary-pill" id="plan-display">Standard</div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@company.com" />
+          <span class="form-error" data-error="email">Valid email required</span>
+        </div>
+        <div class="form-group">
+          <label for="scope">Project scope</label>
+          <textarea id="scope" name="scope" rows="3" required placeholder="Briefly describe your site, program, and timeline."></textarea>
+          <span class="form-error" data-error="scope">Scope is required</span>
+        </div>
+        <button class="btn btn-primary" type="submit">Save selection</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const planInput = document.getElementById('selected-plan');
+      const planDisplay = document.getElementById('plan-display');
+      document.querySelectorAll('.package-card').forEach(card => {
+        card.addEventListener('click', () => {
+          planInput.value = card.dataset.plan;
+          planDisplay.textContent = card.dataset.plan;
+        });
+      });
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

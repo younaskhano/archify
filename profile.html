@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="profile">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+    <main class="container dash-layout">
+    <aside class="side-nav">
+      <h4>Client</h4>
+      <a data-client-nav="dashboard" href="dashboard.html">Dashboard</a>
+      <a data-client-nav="tracking" href="tracking.html">Tracking</a>
+      <a data-client-nav="payments" href="payments.html">Payments</a>
+      <a data-client-nav="messages" href="messages.html">Messages</a>
+      <a data-client-nav="profile" href="profile.html">Profile</a>
+      <a class="logout" href="#" onclick="localStorage.removeItem('archifyUser'); window.location.href='login.html'; return false;">Logout</a>
+    </aside>
+    <div>
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Profile</p>
+          <h1 class="section-title">Account preferences.</h1>
+          <p class="section-sub">Manage your contact details, notifications, and billing.</p>
+        </div>
+        <a class="btn btn-primary" href="dashboard.html">Back to dashboard</a>
+      </div>
+
+      <div class="columns">
+        <form class="form-panel" data-validate>
+          <h3 class="section-title" style="font-size:22px;">Contact</h3>
+          <div class="form-group">
+            <label for="fullname">Full name</label>
+            <input id="fullname" name="fullname" required value="Jordan Ellis" />
+            <span class="form-error" data-error="fullname">Name is required</span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required value="jordan@archifyclient.com" />
+            <span class="form-error" data-error="email">Valid email required</span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" required value="+971 50 000 0000" />
+            <span class="form-error" data-error="phone">Phone is required</span>
+          </div>
+          <button class="btn btn-primary" type="submit">Save profile</button>
+        </form>
+
+        <form class="form-panel" data-validate>
+          <h3 class="section-title" style="font-size:22px;">Preferences</h3>
+          <div class="form-group">
+            <label for="timezone">Timezone</label>
+            <select id="timezone" name="timezone" required>
+              <option>GMT+3 — Riyadh</option>
+              <option>GMT — London</option>
+              <option>GMT+4 — Dubai</option>
+              <option>GMT-5 — New York</option>
+            </select>
+            <span class="form-error" data-error="timezone">Select timezone</span>
+          </div>
+          <div class="form-group">
+            <label for="notifications">Notifications</label>
+            <select id="notifications" name="notifications" required>
+              <option>Weekly summary + critical alerts</option>
+              <option>Critical alerts only</option>
+              <option>All updates</option>
+            </select>
+            <span class="form-error" data-error="notifications">Select preference</span>
+          </div>
+          <button class="btn btn-primary" type="submit">Save preferences</button>
+        </form>
+      </div>
+    </section>
+      </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+

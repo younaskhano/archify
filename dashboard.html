@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Dashboard — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+    <main class="container dash-layout">
+    <aside class="side-nav">
+      <h4>Client</h4>
+      <a data-client-nav="dashboard" href="dashboard.html">Dashboard</a>
+      <a data-client-nav="tracking" href="tracking.html">Tracking</a>
+      <a data-client-nav="payments" href="payments.html">Payments</a>
+      <a data-client-nav="messages" href="messages.html">Messages</a>
+      <a data-client-nav="profile" href="profile.html">Profile</a>
+      <a class="logout" href="#" onclick="localStorage.removeItem('archifyUser'); window.location.href='login.html'; return false;">Logout</a>
+    </aside>
+    <div>
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Client dashboard</p>
+          <h1 class="section-title">Welcome back, Jordan.</h1>
+          <p class="section-sub">Track milestones, approvals, payments, and conversations in one premium workspace.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-ghost" href="messages.html">Messages</a>
+          <a class="btn btn-primary" href="tracking.html">Open tracking</a>
+        </div>
+      </div>
+
+      <div class="card-row">
+        <div class="stat-card">
+          <p class="stat-label">Active projects</p>
+          <p class="stat-value">2</p>
+          <p class="card-meta">Villa + Wellness Retreat</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Invoices due</p>
+          <p class="stat-value">$24.6k</p>
+          <p class="card-meta">Next payment in 7 days</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Approvals</p>
+          <p class="stat-value">3</p>
+          <p class="card-meta">Floor plans · Lighting · Landscape</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Site visit</p>
+          <p class="stat-value">Mar 28</p>
+          <p class="card-meta">Riyadh | Lead: Omar</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:24px;">
+        <div class="surface">
+          <div class="section-header" style="margin-bottom:12px;">
+            <h3 class="section-title" style="font-size:22px;">Active projects</h3>
+            <a class="btn btn-ghost" href="tracking.html">See all</a>
+          </div>
+          <div class="activity-list">
+            <div class="activity-item">
+              <div>
+                <strong>Verdant Courtyard House</strong>
+                <p class="card-meta">Design Development · 64% complete</p>
+                <div class="progress-line"><span style="width:64%"></span></div>
+              </div>
+              <div class="pill gold">Track</div>
+            </div>
+            <div class="activity-item">
+              <div>
+                <strong>Azura Urban Retreat</strong>
+                <p class="card-meta">Construction Admin · 48% complete</p>
+                <div class="progress-line"><span style="width:48%"></span></div>
+              </div>
+              <div class="pill">Site log</div>
+            </div>
+          </div>
+        </div>
+        <div class="surface">
+          <h3 class="section-title" style="font-size:22px;">Payment summary</h3>
+          <div class="total-card" style="margin:12px 0 14px;">
+            <div class="surface" style="padding:12px;">
+              <p class="stat-label">Outstanding</p>
+              <p class="stat-value">$24.6k</p>
+            </div>
+            <div class="surface" style="padding:12px;">
+              <p class="stat-label">Paid</p>
+              <p class="stat-value">$182k</p>
+            </div>
+          </div>
+          <p class="card-meta">Next invoice: 30% DD package · Due Mar 21</p>
+          <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn btn-primary" href="payments.html">Review invoices</a>
+            <a class="btn btn-ghost" href="messages.html">Talk to finance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:24px;">
+        <div class="surface">
+          <div class="section-header" style="margin-bottom:12px;">
+            <h3 class="section-title" style="font-size:22px;">Recent activity</h3>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item"><h4>Lighting layout submitted</h4><p>Awaiting your approval.</p></div>
+            <div class="timeline-item"><h4>Materials lab session booked</h4><p>March 22, Dubai Studio.</p></div>
+            <div class="timeline-item"><h4>Site log uploaded</h4><p>Photo set + QA/QC notes from March 10.</p></div>
+          </div>
+        </div>
+        <div class="surface">
+          <div class="section-header" style="margin-bottom:12px;">
+            <h3 class="section-title" style="font-size:22px;">Quick actions</h3>
+          </div>
+          <div class="card-row">
+            <a class="service-card" href="tracking.html">
+              <div class="chip">Timeline</div>
+              <h3>Track milestones</h3>
+              <p class="card-meta">View phases, approvals, and RFIs.</p>
+            </a>
+            <a class="service-card" href="messages.html">
+              <div class="chip">Messages</div>
+              <h3>Message team</h3>
+              <p class="card-meta">Chat with PMs and architects.</p>
+            </a>
+            <a class="service-card" href="packages.html">
+              <div class="chip">Scope</div>
+              <h3>Adjust package</h3>
+              <p class="card-meta">Upgrade services as we progress.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+      </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Tracking — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="tracking">
+    <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+    <main class="container dash-layout">
+    <aside class="side-nav">
+      <h4>Client</h4>
+      <a data-client-nav="dashboard" href="dashboard.html">Dashboard</a>
+      <a data-client-nav="tracking" href="tracking.html">Tracking</a>
+      <a data-client-nav="payments" href="payments.html">Payments</a>
+      <a data-client-nav="messages" href="messages.html">Messages</a>
+      <a data-client-nav="profile" href="profile.html">Profile</a>
+      <a class="logout" href="#" onclick="localStorage.removeItem('archifyUser'); window.location.href='login.html'; return false;">Logout</a>
+    </aside>
+    <div>
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Project tracking</p>
+          <h1 class="section-title">Verdant Courtyard House</h1>
+          <p class="section-sub">Live milestone updates, approvals, site logs, and payments in one view.</p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-ghost" href="messages.html">Contact PM</a>
+          <a class="btn btn-primary" href="dashboard.html">Back to dashboard</a>
+        </div>
+      </div>
+
+      <div class="card-row">
+        <div class="stat-card">
+          <p class="stat-label">Current phase</p>
+          <p class="stat-value">Design Dev</p>
+          <p class="card-meta">Interior layouts & lighting</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Progress</p>
+          <p class="stat-value">64%</p>
+          <p class="card-meta">Overall completion</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-label">Next approval</p>
+          <p class="stat-value">Apr 12</p>
+          <p class="card-meta">Kitchen + wardrobe package</p>
+        </div>
+      </div>
+
+      <div class="phase-grid" style="margin-top:18px;">
+        <div class="phase-card">
+          <div class="phase-header">
+            <div>
+              <p class="stat-label">Phase 1</p>
+              <strong>Concept</strong>
+            </div>
+            <div class="pill gold">Complete</div>
+          </div>
+          <div class="progress-line" style="margin-top:10px;"><span style="width:100%"></span></div>
+          <p class="card-meta">Signed off with 3D walkthrough.</p>
+        </div>
+        <div class="phase-card">
+          <div class="phase-header">
+            <div>
+              <p class="stat-label">Phase 2</p>
+              <strong>Design Development</strong>
+            </div>
+            <div class="pill">64%</div>
+          </div>
+          <div class="progress-line" style="margin-top:10px;"><span style="width:64%"></span></div>
+          <p class="card-meta">Lighting, millwork, and bathroom packages in review.</p>
+        </div>
+        <div class="phase-card">
+          <div class="phase-header">
+            <div>
+              <p class="stat-label">Phase 3</p>
+              <strong>Construction Admin</strong>
+            </div>
+            <div class="pill">Queued</div>
+          </div>
+          <div class="progress-line" style="margin-top:10px;"><span style="width:12%"></span></div>
+          <p class="card-meta">Mobilization ready; contractor onboarding scheduled.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:24px;">
+        <div class="surface">
+          <h3 class="section-title" style="font-size:22px;">Milestones</h3>
+          <table class="table">
+            <thead><tr><th>Item</th><th>Owner</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Floor plan rev 3</td><td>Archify</td><td><span class="status-pill green">Approved</span></td></tr>
+              <tr><td>Lighting layout</td><td>Client</td><td><span class="status-pill amber">Pending</span></td></tr>
+              <tr><td>Landscape concept</td><td>Archify</td><td><span class="status-pill green">Submitted</span></td></tr>
+              <tr><td>MEP coordination</td><td>Consultant</td><td><span class="status-pill amber">In review</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="surface">
+          <h3 class="section-title" style="font-size:22px;">Site log</h3>
+          <div class="timeline">
+            <div class="timeline-item"><h4>Mar 10</h4><p>Mock-up ceiling installed; acoustic test passed.</p></div>
+            <div class="timeline-item"><h4>Mar 06</h4><p>Facade bronze fins delivered on site.</p></div>
+            <div class="timeline-item"><h4>Mar 02</h4><p>Structural inspection cleared level 02 slab.</p></div>
+          </div>
+          <div style="margin-top:12px;">
+            <a class="btn btn-primary" href="messages.html">Message project manager</a>
+          </div>
+        </div>
+      </div>
+    </section>
+      </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and experiential design for modern icons.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br/>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+

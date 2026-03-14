@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Details — Archify</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="portfolio-details">
+  <header>
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Archify</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a class="nav-link" data-nav="home" href="index.html">Home</a>
+        <a class="nav-link" data-nav="services" href="services.html">Services</a>
+        <a class="nav-link" data-nav="portfolio" href="portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="packages" href="packages.html">Packages</a>
+        <a class="nav-link" data-nav="about" href="about.html">About</a>
+        <a class="nav-link" data-nav="contact" href="contact.html">Contact</a>
+        <a class="nav-link" data-nav="login" href="login.html">Login</a>
+        <a class="btn btn-primary" data-nav="start" href="project-request.html">Start Project</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs">
+      <a href="portfolio.html">Portfolio</a>
+      <span>/</span>
+      <span>Celeste Ridge Villa</span>
+    </nav>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Project</p>
+          <h1 class="section-title">Celeste Ridge Villa</h1>
+          <p class="section-sub">
+            A luxury hillside villa designed to combine elegant outdoor living, panoramic views, and modern residential comfort through refined architecture and landscape planning.
+          </p>
+        </div>
+        <a class="btn btn-primary" href="project-request.html">Request Similar Project</a>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="portfolio-card">
+          <div class="portfolio-thumb" style="height: 320px;">
+            <img class="image-cover" src="images/pool.jpg" alt="Celeste Ridge Villa" />
+          </div>
+          <p class="meta">Scope: Architecture + Interior Design + Landscape Planning</p>
+          <p class="card-meta">
+            Key highlights: elevated terrace design, infinity pool integration, outdoor sitting area, premium lighting concept, and open-view residential planning.
+          </p>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card">
+            <p class="stat-label">Project Type</p>
+            <p class="stat-value">Luxury Villa</p>
+            <p class="card-meta">Private residential development</p>
+          </div>
+
+          <div class="stat-card">
+            <p class="stat-label">Area</p>
+            <p class="stat-value">1,400 m²</p>
+            <p class="card-meta">Villa, pool deck, terrace, and outdoor spaces</p>
+          </div>
+
+          <div class="stat-card">
+            <p class="stat-label">Completion</p>
+            <p class="stat-value">2025</p>
+            <p class="card-meta">Delivered with design and site coordination support</p>
+          </div>
+
+          <div class="stat-card">
+            <p class="stat-label">Client Feedback</p>
+            <p class="stat-value">9.7 / 10</p>
+            <p class="card-meta">Based on client review and final satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Overview</p>
+          <h2 class="section-title">Project Summary</h2>
+        </div>
+      </div>
+
+      <div class="portfolio-card">
+        <p class="card-meta" style="font-size: 1rem; line-height: 1.8;">
+          Celeste Ridge Villa was planned as a premium residential project focused on comfort, privacy, and strong visual connection with the surrounding city view. 
+          The design combines clean modern lines, warm exterior finishes, elegant outdoor seating, and a pool area that enhances both relaxation and lifestyle appeal. 
+          Special attention was given to space flow, lighting, outdoor usability, and a refined luxury atmosphere that matches the client’s vision.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <p class="chip">Process</p>
+          <h2 class="section-title">Project Timeline</h2>
+        </div>
+        <a class="btn btn-ghost" href="tracking.html">Track Live Project</a>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h4>Client Consultation</h4>
+          <p>We discussed the client’s lifestyle needs, design style, preferred layout, and outdoor living priorities.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h4>Concept Planning</h4>
+          <p>Initial design concepts were prepared with terrace layout ideas, pool positioning, and view-oriented planning.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h4>Design Development</h4>
+          <p>Architectural details, material direction, outdoor deck features, and lighting concepts were refined.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h4>Final Delivery</h4>
+          <p>Final project drawings, design presentations, and implementation support were provided for smooth execution.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap: 16px;">
+      <div>
+        <div class="brand">Archify</div>
+        <p>Architecture, interiors, and renovation solutions designed for modern living and practical results.</p>
+      </div>
+      <div>
+        <p class="card-meta">Visit</p>
+        <p>Riyadh, Kingdom of Saudi Arabia</p>
+      </div>
+      <div>
+        <p class="card-meta">Contact</p>
+        <p>younaskhanl9@gmail.com<br>+966582577953</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
